@@ -1,541 +1,308 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#fff0f5">
-<title>A little gift for Hetvi | From Paras ♡</title>
+<meta name="theme-color" content="#f9e8f1">
+<title>Happiest Birthday Hetvi Didi! 🎂</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
 
 <style>
-:root{--ink:#56384b;--muted:#987486;--rose:#d979a0;--pink:#f4b7cd;--pale:#fff4f7;--cream:#fffaf4;--gold:#d6ad70;--plum:#76516c;--glass:#ffffffb8}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:82px}
-body{margin:0;background:var(--pale);color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}
-button,a{font:inherit}
-button{cursor:pointer}
+:root{
+  --pink:#f5c8dc;--deep:#9b5578;--purple:#a99acb;
+  --cream:#fff9f5;--ink:#563c50;--gold:#d6ae76;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer}
 a{color:inherit;text-decoration:none}
-::selection{background:#f2c0d3;color:#613c52}
+section{position:relative;padding:100px 7%;overflow:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond',serif}
+h2{font-size:clamp(2.5rem,6vw,4.5rem);font-weight:500}
+p{line-height:1.8}
+.script{font-family:'Great Vibes',cursive;color:var(--deep)}
+.eyebrow{text-transform:uppercase;letter-spacing:4px;font-size:11px;color:var(--deep);font-weight:700;margin-bottom:16px}
+.section-heading{text-align:center;max-width:700px;margin:0 auto 55px}
+.section-heading p{margin-top:12px;color:#876d80}
+.btn{border:0;border-radius:50px;padding:15px 28px;background:linear-gradient(135deg,#b76d91,#8d5d8e);color:white;font-weight:600;letter-spacing:.4px;box-shadow:0 12px 30px #a65d852b;transition:.35s}
+.btn:hover{transform:translateY(-4px);box-shadow:0 17px 35px #a65d8545}
+.btn-outline{background:transparent;border:1px solid #b77b9d;color:var(--deep);box-shadow:none}
+.glow{position:absolute;width:250px;height:250px;border-radius:50%;background:#f4c6dd;filter:blur(90px);opacity:.45;pointer-events:none}
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .9s ease,transform .9s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:1000;background:linear-gradient(90deg,#d88eae,#a99acb)}
 
-#progress{position:fixed;z-index:99;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#e68eaf,#d7b77f)}
-.nav{position:fixed;z-index:50;top:0;left:0;width:100%;display:flex;align-items:center;justify-content:space-between;padding:15px clamp(16px,5vw,64px);background:#fffaf4b8;backdrop-filter:blur(18px);border-bottom:1px solid #fff;transform:translateY(-110%);transition:.6s}
-.nav.visible{transform:translateY(0)}
-.brand{font-family:"Great Vibes",cursive;font-size:2rem;color:#bd6e91}
-.navlinks{display:flex;gap:clamp(10px,2vw,26px);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:#8e667a}
-.navlinks a:hover{color:#c35f8c}
-.music-toggle{border:1px solid #e7b4c8;background:#fff9f6;color:#a95d7e;border-radius:50px;padding:9px 14px;font-size:.75rem}
+/* INTRO */
+#intro{min-height:100svh;display:grid;place-items:center;text-align:center;padding:30px 20px;background:radial-gradient(ellipse at 50% 30%,#fff 0%,#fbe8f1 45%,#e9ddf2 100%)}
+.intro-content{position:relative;z-index:2;max-width:760px}
+.intro-date{letter-spacing:5px;text-transform:uppercase;font-size:12px;color:#966b88}
+.intro-title{font-size:clamp(3.2rem,10vw,7rem);line-height:1.05;margin:22px 0}
+.intro-sub{font-size:15px;letter-spacing:2px;margin-bottom:32px}
+.envelope{width:100px;height:75px;margin:30px auto 35px;position:relative;background:#eabbd0;border-radius:5px;box-shadow:0 12px 30px #9f62852b;animation:float 3s ease-in-out infinite}
+.envelope:before{content:"";position:absolute;top:0;left:0;border-left:50px solid transparent;border-right:50px solid transparent;border-top:43px solid #d995b3;transform-origin:top}
+.envelope:after{content:"♥";position:absolute;left:42px;top:28px;color:white;font-size:20px}
+@keyframes float{50%{transform:translateY(-12px) rotate(2deg)}}
+.sparkle{position:absolute;border-radius:50%;background:white;box-shadow:0 0 18px 5px #fff;animation:twinkle 3s infinite alternate}
+@keyframes twinkle{from{opacity:.2;transform:scale(.6)}to{opacity:1;transform:scale(1.3)}}
 
-section{position:relative}
-.intro{min-height:100svh;display:grid;place-items:center;padding:30px 18px;background:radial-gradient(ellipse at 50% 25%,#fff 0,#fff0f5 46%,#f6dce7 100%);overflow:hidden}
-.intro:before,.intro:after{content:"";position:absolute;width:42vw;height:42vw;border:1px solid #e9bfd0;border-radius:50%;opacity:.45;animation:orbit 28s linear infinite}
-.intro:before{width:68vw;height:68vw}
-.intro:after{width:88vw;height:88vw;animation-direction:reverse}
-.intro-card{position:relative;z-index:2;text-align:center;width:min(94vw,760px);padding:clamp(36px,8vw,78px) 24px;border:1px solid #ffffff;border-radius:34px;background:#ffffff82;box-shadow:0 30px 100px #b66b8c24;backdrop-filter:blur(16px);animation:riseIn 1.4s both}
-.topline{font-size:.68rem;letter-spacing:.34em;text-transform:uppercase;color:#b17a93}
-.intro-script{font-family:"Great Vibes",cursive;font-size:clamp(3rem,10vw,6.8rem);line-height:1.08;color:#bd7092;margin:20px 0 6px}
-.from{font-family:"Playfair Display",serif;font-size:clamp(1rem,3vw,1.45rem);letter-spacing:.17em;text-transform:uppercase;color:#745064}
-.intro-sub{max-width:420px;margin:22px auto 30px;line-height:1.8;color:#9b7889;font-size:.94rem}
-.cta{border:0;border-radius:50px;padding:15px 26px;background:linear-gradient(120deg,#d879a0,#bd82b1);color:white;box-shadow:0 12px 30px #c879a04d;letter-spacing:.04em;transition:.3s}
-.cta:hover{transform:translateY(-4px);box-shadow:0 18px 34px #c879a066}
-.tiny{font-size:.72rem;color:#b28a9c;margin-top:18px}
-.float{position:absolute;pointer-events:none;animation:drift 8s ease-in-out infinite}
-.heart{font-size:clamp(20px,4vw,42px);color:#e6a4bd;opacity:.7}
-.h1{top:15%;left:10%}.h2{right:12%;top:22%;animation-delay:2s}
-.h3{bottom:13%;left:17%;animation-delay:1s}.h4{bottom:17%;right:14%;animation-delay:3s}
-#experience{display:none}
-#experience.open{display:block;animation:fade .9s both}
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:#fff9f2df;backdrop-filter:blur(15px);border-bottom:1px solid #e8d7e1;display:flex;justify-content:center;gap:clamp(12px,3vw,35px);padding:15px 10px;flex-wrap:wrap}
+nav a{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#805e75}
+nav a:hover{color:#c06d97}
 
-.hero{min-height:100svh;padding:130px 20px 80px;display:grid;place-items:center;text-align:center;overflow:hidden;background:linear-gradient(155deg,#fff0f5,#fffaf6 56%,#f9e3ec)}
-.hero-orb{position:absolute;width:min(70vw,700px);aspect-ratio:1;border-radius:50%;background:#fff9;filter:blur(40px);top:12%;left:50%;transform:translateX(-50%);z-index:0}
-.hero-content{position:relative;z-index:2}
-.eyebrow{font-size:.68rem;letter-spacing:.32em;text-transform:uppercase;color:#b57b94}
-.hero h1{font-family:"Playfair Display",serif;font-weight:500;font-size:clamp(3.3rem,12vw,9rem);line-height:.9;letter-spacing:-.055em;color:#b65f86;margin:24px 0 10px;text-shadow:0 12px 40px #e7adc455}
-.hero h1 span{display:block;font-family:"Great Vibes",cursive;font-size:.82em;letter-spacing:0;color:#d18eaa;margin-top:12px}
-.hero-copy{max-width:590px;margin:25px auto;color:#8f6d7e;line-height:1.9;font-size:clamp(.92rem,2vw,1.08rem)}
-.hero-photo{width:clamp(180px,34vw,300px);height:clamp(230px,43vw,390px);object-fit:cover;object-position:center 22%;border:9px solid #fff;border-radius:48% 48% 28px 28px;box-shadow:0 24px 70px #a85e7c36;transform:rotate(-2deg);margin:20px auto 10px;animation:photoFloat 6s ease-in-out infinite}
-.scrollcue{margin-top:35px;font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;color:#b58b9c;animation:bob 2s infinite}
+/* HERO */
+#home{min-height:90vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px;background:linear-gradient(130deg,#fff8f3,#f8e5ef 55%,#eee6f6)}
+.hero-copy{max-width:560px;z-index:2}
+.hero-copy h1{font-size:clamp(3.5rem,7vw,6.5rem);line-height:.98;margin:15px 0}
+.hero-copy .subtitle{font-size:17px;color:#80677c;margin:25px 0}
+.hero-photo-wrap{position:relative;max-width:430px;margin:auto}
+.hero-photo{width:100%;height:570px;object-fit:cover;object-position:center 25%;border-radius:48% 48% 18px 18px;border:9px solid #fff;box-shadow:0 25px 70px #8d56752b}
+.photo-caption{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);background:white;padding:13px 25px;border-radius:40px;white-space:nowrap;box-shadow:0 8px 25px #714d6520;font-family:'Great Vibes';font-size:25px;color:var(--deep)}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
 
-.section{padding:clamp(76px,11vw,140px) 20px;overflow:hidden}
-.section-inner{width:min(1100px,100%);margin:auto}
-.center{text-align:center}
-.section-kicker{font-size:.67rem;letter-spacing:.3em;text-transform:uppercase;color:#bd83a0}
-.section-title{font-family:"Playfair Display",serif;font-size:clamp(2.5rem,7vw,5.4rem);font-weight:500;line-height:1.05;color:#9e5879;margin:16px 0 18px}
-.section-lead{max-width:660px;margin:0 auto;color:#8e7180;line-height:1.9}
+/* BOUQUET */
+#bouquet{background:linear-gradient(150deg,#fffaf6,#f8e7f0)}
+.bouquet-area{max-width:800px;margin:auto;text-align:center}
+.bouquet{height:330px;max-width:420px;margin:0 auto 35px;position:relative;display:flex;justify-content:center;align-items:flex-end}
+.stems{position:absolute;bottom:12px;width:6px;height:180px;background:linear-gradient(90deg,#628f70,#9bbd8c);border-radius:10px;transform-origin:bottom}
+.stem1{transform:rotate(-28deg);height:170px}.stem2{transform:rotate(-12deg);height:200px}.stem3{transform:rotate(8deg);height:190px}.stem4{transform:rotate(25deg);height:170px}
+.flower{position:absolute;width:75px;height:75px;bottom:180px;animation:bloom 1.5s backwards}
+.flower:nth-of-type(6){left:18%;bottom:155px;animation-delay:.3s}
+.flower:nth-of-type(7){left:33%;bottom:205px;animation-delay:.6s}
+.flower:nth-of-type(8){left:51%;bottom:210px;animation-delay:.9s}
+.flower:nth-of-type(9){left:68%;bottom:165px;animation-delay:1.2s}
+.flower:nth-of-type(10){left:40%;bottom:145px;animation-delay:1.5s}
+.petal{position:absolute;width:28px;height:42px;border-radius:50%;left:24px;top:0;transform-origin:14px 37px;background:linear-gradient(#ffdfeb,#e9a5c4)}
+.petal:nth-child(2){transform:rotate(60deg)}.petal:nth-child(3){transform:rotate(120deg)}.petal:nth-child(4){transform:rotate(180deg)}.petal:nth-child(5){transform:rotate(240deg)}.petal:nth-child(6){transform:rotate(300deg)}
+.flower-center{position:absolute;width:20px;height:20px;border-radius:50%;background:#e5b66d;left:28px;top:28px;z-index:2}
+.wrap{position:absolute;bottom:0;width:230px;height:125px;background:linear-gradient(135deg,#e8c0d2,#c68ba9);clip-path:polygon(8% 0,92% 0,70% 100%,30% 100%);opacity:.95}
+.bow{position:absolute;bottom:105px;width:65px;height:35px;border:8px solid #a96588;border-radius:50% 50% 10% 50%;transform:rotate(20deg)}
+.bow:after{content:"";position:absolute;width:65px;height:35px;border:8px solid #a96588;border-radius:50% 50% 50% 10%;transform:translate(28px,-7px) rotate(-40deg)}
+@keyframes bloom{from{transform:scale(0) rotate(-35deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+.bouquet-message{font-family:'Great Vibes';font-size:clamp(2rem,5vw,3.5rem);color:var(--deep)}
+.bouquet-note{max-width:550px;margin:12px auto 25px;color:#80677c}
 
-.story{background:#fffaf6}
-.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,80px);align-items:center;margin-top:55px}
-.photo-frame{position:relative;padding:14px;background:white;box-shadow:0 24px 70px #a86b8520;transform:rotate(-2deg);max-width:470px;margin:auto}
-.photo-frame:before{content:"";position:absolute;inset:-12px;border:1px solid #e5b9ca;transform:rotate(4deg);z-index:0}
-.photo-frame img{display:block;position:relative;z-index:1;width:100%;max-height:610px;object-fit:cover;object-position:center 20%}
-.caption{position:relative;z-index:2;text-align:center;font-family:"Great Vibes",cursive;color:#b76f90;font-size:2rem;padding:12px 0 2px}
+/* GALLERY */
+#memories{background:#fffaf7}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;max-width:1100px;margin:auto}
+.gallery-card{background:white;padding:12px 12px 22px;box-shadow:0 15px 40px #77526916;transform:rotate(var(--tilt));transition:.5s}
+.gallery-card:hover{transform:translateY(-10px) rotate(0deg)}
+.gallery-card img{width:100%;height:360px;object-fit:cover;display:block;border-radius:3px}
+.gallery-card p{text-align:center;font-family:'Great Vibes';font-size:27px;margin-top:15px;color:var(--deep)}
+.memory-note{text-align:center;margin-top:35px;color:#896e81}
 
-.letter{background:linear-gradient(140deg,#f8e3ec,#fff7f2 60%,#f5e8f0)}
-.letter-paper{max-width:790px;margin:44px auto 0;padding:clamp(28px,6vw,65px);background:#fffdf9;border:1px solid #fff;box-shadow:0 25px 75px #a66a8524;position:relative}
-.letter-paper:before{content:"";position:absolute;inset:12px;border:1px solid #f0d9df;pointer-events:none}
-.letter-paper p{position:relative;color:#7f6573;line-height:2;font-size:1rem}
-.letter-paper .salute{font-family:"Great Vibes",cursive;font-size:2.8rem;color:#ba6d8e}
-.sign{font-family:"Great Vibes",cursive;font-size:2.7rem;color:#b9678c;text-align:right;margin-top:20px}
+/* LETTER */
+#letter{background:linear-gradient(135deg,#eee7f5,#fbe9f1)}
+.letter-paper{max-width:780px;margin:auto;padding:clamp(25px,6vw,65px);background:#fffdf8;border:1px solid #ead9c7;box-shadow:0 25px 70px #72536b20;position:relative}
+.letter-paper:before{content:"";position:absolute;inset:12px;border:1px solid #ead9d9;pointer-events:none}
+.letter-paper h3{font-size:2.5rem;color:var(--deep);margin-bottom:20px}
+.letter-paper p{margin:14px 0;color:#725b6d}
+.signature{font-family:'Great Vibes';font-size:40px;color:var(--deep);margin-top:25px}
 
-.wishes{background:#fffaf6}
-.wish-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
-.wish-card{padding:28px 22px;border:1px solid #f0d8e2;background:linear-gradient(145deg,#fff,#fff4f7);border-radius:20px;min-height:190px;box-shadow:0 12px 40px #a96b8510;transition:.35s}
-.wish-card:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 20px 45px #a96b8520}
-.wish-icon{font-size:2rem}
-.wish-card h3{font-family:"Playfair Display",serif;font-weight:500;color:#a85e80;font-size:1.35rem;margin:15px 0 8px}
-.wish-card p{font-size:.87rem;color:#927587;line-height:1.7;margin:0}
+/* WISHES */
+#wishes{background:#fffaf6}
+.wishes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1050px;margin:auto}
+.wish-card{background:linear-gradient(145deg,#fff,#f9edf3);padding:32px 25px;border-radius:18px;text-align:center;border:1px solid #f0dce7;transition:.4s}
+.wish-card:hover{transform:translateY(-8px);box-shadow:0 15px 35px #8d56751a}
+.wish-card .emoji{font-size:36px;margin-bottom:15px}
+.wish-card h3{font-size:27px;margin-bottom:8px;color:var(--deep)}
+.wish-card p{font-size:14px;color:#806d7d}
 
-.interactive{background:linear-gradient(135deg,#f7e4ed,#fff8f3)}
-.surprise-box{max-width:780px;margin:45px auto 0;text-align:center;padding:clamp(25px,5vw,55px);border-radius:28px;background:#ffffffa8;border:1px solid white;box-shadow:0 20px 70px #a86c8620}
-.question{font-family:"Playfair Display",serif;font-size:clamp(1.5rem,4vw,2.4rem);color:#a95e80}
-.answer-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:25px 0}
-.answer{border:1px solid #e5b6c9;border-radius:50px;padding:12px 19px;background:#fff;color:#9b5c7a;transition:.25s}
-.answer:hover,.answer.selected{background:#d987a8;color:white}
-.feedback{min-height:32px;color:#a76586;font-size:.95rem}
+/* QUESTION */
+#surprise{text-align:center;background:linear-gradient(130deg,#f9e5ee,#ece6f6)}
+.question-box{max-width:650px;margin:auto}
+.question-box h2{margin-bottom:20px}
+.answer-buttons{display:flex;justify-content:center;gap:15px;margin:30px 0;flex-wrap:wrap}
+#answerMessage{min-height:45px;font-family:'Great Vibes';font-size:32px;color:var(--deep)}
 
-.cake-section{background:#fffaf6;text-align:center}
-.cake-stage{position:relative;width:min(340px,85vw);height:290px;margin:35px auto 0}
-.cake-shadow{position:absolute;bottom:18px;left:4%;width:92%;height:25px;border-radius:50%;background:#e8c7d4}
-.cake-base{position:absolute;bottom:35px;left:12%;width:76%;height:105px;border-radius:20px 20px 28px 28px;background:linear-gradient(180deg,#f7bfd0,#df86a7);box-shadow:inset 0 -12px 0 #ca7395,0 18px 30px #b76e8d30}
-.cake-top{position:absolute;bottom:123px;left:12%;width:76%;height:45px;border-radius:50%;background:#fff2f4;border-bottom:7px solid #e8a6bd}
-.drip{position:absolute;bottom:96px;left:17%;width:12px;height:31px;background:#fff1f4;border-radius:0 0 10px 10px;box-shadow:55px 9px #fff1f4,112px -3px #fff1f4,170px 7px #fff1f4}
-.candle{position:absolute;bottom:160px;left:calc(50% - 6px);height:60px;width:12px;border-radius:4px;background:repeating-linear-gradient(45deg,#fff 0 7px,#d985a6 7px 13px);z-index:2}
-.flame{position:absolute;top:-25px;left:1px;width:11px;height:22px;border-radius:50% 50% 50% 0;transform:rotate(45deg);background:radial-gradient(circle at 65% 65%,#fff8bd,#ffb84d 55%,#f47b61);filter:drop-shadow(0 0 12px #ffba59);animation:flicker .6s infinite alternate}
-.cake-stage.blown .flame{display:none}
-.cake-instruction{color:#98798a;font-size:.85rem;margin-top:10px}
-.wish-result{font-family:"Great Vibes",cursive;font-size:2.4rem;color:#b9698d;min-height:44px;margin-top:15px}
+/* CAKE */
+#cake-section{background:#fff9f5;text-align:center}
+.cake-wrap{position:relative;width:250px;height:240px;margin:40px auto 20px}
+.cake-base{position:absolute;bottom:20px;left:20px;width:210px;height:100px;background:#d78ead;border-radius:15px 15px 25px 25px;box-shadow:inset 0 -12px #bd7396}
+.cake-base:before{content:"";position:absolute;top:0;left:0;width:100%;height:28px;background:#fff0f5;border-radius:50%}
+.cake-top{position:absolute;bottom:110px;left:35px;width:180px;height:60px;background:#f5c8d9;border-radius:50% 50% 8px 8px}
+.cake-top:after{content:"";position:absolute;bottom:-13px;left:0;width:100%;height:25px;background:#fff1f6;border-radius:50%}
+.candle{position:absolute;bottom:168px;left:119px;width:13px;height:53px;background:repeating-linear-gradient(45deg,#fff 0 6px,#b18bc6 6px 12px);border-radius:3px}
+.flame{position:absolute;bottom:220px;left:116px;width:20px;height:29px;background:radial-gradient(ellipse at 50% 70%,#fff5b0 0 15%,#ffbd5d 40%,#f27a49 75%);border-radius:50% 50% 45% 45%;filter:drop-shadow(0 0 12px #ffba59);animation:flicker .5s infinite alternate}
+@keyframes flicker{to{transform:scale(.85) rotate(5deg)}}
+.cake-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+#wishReveal{margin-top:25px;font-family:'Great Vibes';font-size:35px;color:var(--deep);min-height:45px}
 
-.final{min-height:85svh;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 50% 30%,#fff,#f9e5ed 62%,#f0d6e3);padding:70px 20px}
-.final h2{font-family:"Great Vibes",cursive;font-size:clamp(4rem,14vw,9rem);font-weight:400;color:#b9698d;margin:10px 0}
-.final p{max-width:580px;line-height:1.9;color:#8e6c7d}
-.final .fromline{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:#b17c94;margin-top:35px}
-footer{text-align:center;padding:24px;color:#ae8597;font-size:.75rem;background:#fff8f6}
+/* FINALE */
+#finale{min-height:85vh;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at center,#fce9f1,#e9def1)}
+.finale-inner{max-width:800px}
+.finale-inner h2{font-size:clamp(3rem,8vw,6rem);line-height:1.1;margin:20px 0}
+.finale-inner p{font-size:16px;color:#80677c}
+.finale-sign{font-family:'Great Vibes';font-size:42px;color:var(--deep);margin-top:25px}
+footer{text-align:center;padding:25px;background:#f0e2ec;color:#846a7c;font-size:12px}
 
-#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:100}
-.fall{position:fixed;top:-35px;z-index:80;pointer-events:none;color:#d58eaa;animation:fall linear forwards}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
-.reveal.in{opacity:1;transform:translateY(0)}
+/* MUSIC */
+.music-button{position:fixed;right:20px;bottom:20px;z-index:150;width:55px;height:55px;border-radius:50%;border:0;background:#a96d91;color:white;font-size:22px;box-shadow:0 8px 25px #80506d44}
+.music-modal{display:none;position:fixed;inset:0;z-index:500;background:#332333aa;backdrop-filter:blur(8px);place-items:center;padding:20px}
+.music-modal.show{display:grid}
+.music-card{width:min(420px,100%);background:#fff8f5;padding:30px;border-radius:22px;text-align:center;position:relative}
+.music-card h3{font-size:32px;color:var(--deep)}
+.music-card p{font-size:13px;margin:12px 0 20px;color:#80677c}
+.music-card iframe{width:100%;height:190px;border:0;border-radius:12px}
+.close-music{position:absolute;right:15px;top:12px;border:0;background:none;font-size:25px;color:#8c667d}
 
-@keyframes orbit{to{transform:rotate(360deg)}}
-@keyframes riseIn{from{opacity:0;transform:translateY(35px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-@keyframes drift{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-22px) rotate(8deg)}}
-@keyframes photoFloat{0%,100%{translate:0 0}50%{translate:0 -12px}}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
-@keyframes flicker{from{scale:1;filter:drop-shadow(0 0 8px #ffba59)}to{scale:1.12;filter:drop-shadow(0 0 16px #ffba59)}}
-@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:0}}
+/* PARTICLES */
+#petals{position:fixed;inset:0;pointer-events:none;z-index:90;overflow:hidden}
+.petal-fall{position:absolute;top:-30px;animation:fall linear forwards;opacity:.8}
+@keyframes fall{to{transform:translateY(110vh) rotate(600deg);opacity:0}}
+.confetti{position:fixed;z-index:300;width:9px;height:14px;top:-20px;animation:confettiFall 3s linear forwards;pointer-events:none}
+@keyframes confettiFall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
 
-@media(max-width:700px){
- .nav{padding:12px 14px}.navlinks{gap:9px;font-size:.58rem}.brand{font-size:1.6rem}
- .story-grid{grid-template-columns:1fr}.wish-grid{grid-template-columns:1fr}
- .wish-card{min-height:auto}.hero{padding-top:115px}
+@media(max-width:800px){
+ section{padding:75px 6%}
+ #home{grid-template-columns:1fr;text-align:center;gap:45px}
+ .hero-copy{margin:auto}
+ .hero-buttons{justify-content:center}
+ .hero-photo{height:470px;max-width:360px}
+ .gallery{grid-template-columns:1fr 1fr;gap:15px}
+ .gallery-card img{height:290px}
+ .wishes-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:500px){
+ nav{gap:12px;padding:12px 5px}
+ nav a{font-size:9px;letter-spacing:.5px}
+ .gallery{grid-template-columns:1fr}
+ .gallery-card{max-width:340px;margin:auto;width:100%}
+ .gallery-card img{height:390px}
+ .wishes-grid{grid-template-columns:1fr}
+ .hero-photo{height:430px}
+ .intro-title{font-size:3.5rem}
+ .bouquet{transform:scale(.85);margin-top:-15px;margin-bottom:0}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
 </style>
 </head>
 
 <body>
 <div id="progress"></div>
-<canvas id="confetti"></canvas>
+<div id="petals"></div>
 
-<nav class="nav" id="nav">
- <div class="brand">For Hetvi ♡</div>
- <div class="navlinks">
-  <a href="#story">Memories</a>
-  <a href="#letter">Letter</a>
-  <a href="#wishes">Wishes</a>
-  <a href="#cake">Cake</a>
+<section id="intro">
+ <div class="sparkle" style="top:15%;left:15%;width:5px;height:5px"></div>
+ <div class="sparkle" style="top:25%;right:17%;width:7px;height:7px;animation-delay:1s"></div>
+ <div class="sparkle" style="bottom:20%;left:25%;width:4px;height:4px;animation-delay:2s"></div>
+ <div class="intro-content">
+  <p class="intro-date">26 December 2026</p>
+  <div class="envelope"></div>
+  <p class="eyebrow">A small gift from your brother PARAS</p>
+  <h1 class="intro-title script">A little magic<br>for Hetvi Didi</h1>
+  <p class="intro-sub">SOME MOMENTS DESERVE TO BE CELEBRATED ✨</p>
+  <button class="btn" id="openSurprise">Open Your Surprise ✨</button>
+  <p style="margin:25px 0;color:#866c80;font-size:14px">A little surprise, made with lots of love.</p>
  </div>
- <button class="music-toggle" id="musicToggle">♫ Play song</button>
+</section>
+
+<nav id="navbar" style="display:none">
+ <a href="#home">Home</a><a href="#bouquet">Flowers</a><a href="#memories">Memories</a>
+ <a href="#letter">Letter</a><a href="#wishes">Wishes</a><a href="#cake-section">Celebrate</a><a href="#finale">Finale</a>
 </nav>
 
-<section class="intro" id="top">
- <span class="float heart h1">♡</span>
- <span class="float heart h2">✿</span>
- <span class="float heart h3">✧</span>
- <span class="float heart h4">♡</span>
- <div class="intro-card">
-  <div class="topline">A little surprise, made just for you</div>
-  <div class="intro-script">A small gift</div>
-  <div class="from">from your brother PARAS</div>
-  <p class="intro-sub">Some people make life brighter just by being in it. This little corner of the internet is for one of them.</p>
-  <button class="cta" id="begin">Open your surprise ♡</button>
-  <div class="tiny">Made with love, a little code & lots of wishes 🧿</div>
+<section id="home">
+ <div class="glow" style="top:10%;left:-100px"></div>
+ <div class="hero-copy reveal">
+  <p class="eyebrow">A day made extra special</p>
+  <p class="script" style="font-size:35px">26 December 2026</p>
+  <h1>Happiest<br><span class="script">Birthday</span><br>Hetvi Didi!</h1>
+  <p class="subtitle">Today is all about smiles, happiness, beautiful memories and celebrating the wonderful person you are.</p>
+  <div class="hero-buttons">
+   <a href="#letter" class="btn">Read Your Letter 💌</a>
+   <a href="#memories" class="btn btn-outline">Explore Memories</a>
+  </div>
+ </div>
+ <div class="hero-photo-wrap reveal">
+  <img class="hero-photo" src="https://paraschaudhary-sudo.github.io/Birthday/hetvi-photo.jpg" alt="Hetvi in her blue saree">
+  <div class="photo-caption">Our Birthday Star ✨</div>
  </div>
 </section>
 
-<main id="experience">
-<section class="hero">
- <div class="hero-orb"></div>
- <div class="hero-content">
-  <div class="eyebrow">Today is all about you</div>
-  <h1>Happiest Birthday!<span>Hetvi Didi</span></h1>
-  <p class="hero-copy">A little celebration for someone who deserves all the happiness, laughter and beautiful things life has to offer.</p>
-  <img class="hero-photo" src="https://paraschaudhary-sudo.github.io/Birthday/hetvi-photo.jpg" alt="Hetvi">
-  <div class="scrollcue">Scroll down · there's more ♡</div>
+<section id="bouquet">
+ <div class="section-heading reveal">
+  <p class="eyebrow">A little garden of happiness</p>
+  <h2>A Bouquet <span class="script">For You</span></h2>
+  <p>Because some people deserve flowers for no reason at all.</p>
+ </div>
+ <div class="bouquet-area reveal">
+  <div class="bouquet">
+   <div class="stems stem1"></div><div class="stems stem2"></div><div class="stems stem3"></div><div class="stems stem4"></div>
+   <div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="flower-center"></i></div>
+   <div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="flower-center"></i></div>
+   <div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="flower-center"></i></div>
+   <div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="flower-center"></i></div>
+   <div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="flower-center"></i></div>
+   <div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="flower-center"></i></div>
+   <div class="wrap"></div><div class="bow"></div>
+  </div>
+  <h3 class="bouquet-message">A little bouquet for you 🌷</h3>
+  <p class="bouquet-note">A little bouquet for someone who deserves all the beautiful things. May your days bloom with happiness, laughter and endless possibilities.</p>
+  <button class="btn btn-outline" id="flowerMessage">A Secret Flower Message 💗</button>
+  <p id="flowerSecret" style="margin-top:18px;min-height:35px;color:#9b5578"></p>
  </div>
 </section>
 
-<section class="section story" id="story">
- <div class="section-inner">
-  <div class="center reveal">
-   <div class="section-kicker">A little memory · 01 / 06</div>
-   <h2 class="section-title">A face full of sunshine</h2>
-   <p class="section-lead">Some pictures hold more than a moment. They hold the warmth, the laughter and the memories we never want to lose.</p>
+<section id="memories">
+ <div class="section-heading reveal">
+  <p class="eyebrow">Little moments, lovely memories</p>
+  <h2>Beautiful <span class="script">Memories</span></h2>
+  <p>Three little glimpses of the birthday star.</p>
+ </div>
+ <div class="gallery">
+  <div class="gallery-card reveal" style="--tilt:-2deg">
+   <img src="https://paraschaudhary-sudo.github.io/Birthday/hetvi-photo.jpg" alt="Hetvi in blue saree">
+   <p>Simply Beautiful 💗</p>
   </div>
-  <div class="story-grid">
-   <div class="photo-frame reveal">
-    <img src="https://paraschaudhary-sudo.github.io/Birthday/hetvi-photo.jpg" alt="A special memory of Hetvi">
-    <div class="caption">Forever special ♡</div>
-   </div>
-   <div class="reveal">
-    <div class="section-kicker">A note from Paras</div>
-    <h2 class="section-title" style="font-size:clamp(2.3rem,5vw,4rem)">Some people are a blessing.</h2>
-    <p class="section-lead" style="margin:0">And you are one of those people. May your days be filled with little reasons to smile, unexpected happiness and memories worth keeping forever.</p>
-   </div>
+  <div class="gallery-card reveal" style="--tilt:2deg">
+   <img src="https://paraschaudhary-sudo.github.io/Birthday/het2.jpeg" alt="Hetvi in blue printed kurti">
+   <p>That Lovely Smile ✨</p>
   </div>
+  <div class="gallery-card reveal" style="--tilt:-1deg">
+   <img src="https://paraschaudhary-sudo.github.io/Birthday/het3.jpeg" alt="Hetvi in black top and blue jeans">
+   <p>Forever A Star 🌸</p>
+  </div>
+ </div>
+ <p class="memory-note reveal">Some memories deserve their own little corner of the internet.</p>
+</section>
+
+<section id="letter">
+ <div class="section-heading reveal">
+  <p class="eyebrow">A few words from the heart</p>
+  <h2>A Little <span class="script">Letter</span></h2>
+ </div>
+ <div class="letter-paper reveal">
+  <h3>Dear Hetvi Didi, 💌</h3>
+  <p>Happiest Birthday! I hope this new year of your life brings you countless reasons to smile, beautiful surprises and moments that you'll remember forever.</p>
+  <p>May you always have the courage to follow your dreams, the strength to overcome every challenge and the happiness that you truly deserve.</p>
+  <p>Keep being yourself, keep smiling and keep making life a little more beautiful just by being in it.</p>
+  <p>This little website is just a small attempt to make your birthday feel a little more special. I hope it brings a smile to your face.</p>
+  <p>Have the most amazing birthday ever. 🎂</p>
+  <div class="signature">With love, Paras ❤️</div>
  </div>
 </section>
 
-<section class="section letter" id="letter">
- <div class="section-inner">
-  <div class="center reveal">
-   <div class="section-kicker">A few words from the heart · 02 / 06</div>
-   <h2 class="section-title">A little letter for you</h2>
-  </div>
-  <div class="letter-paper reveal">
-   <div class="salute">Dear Hetvi Didi,</div>
-   <p>Happiest Birthday! 💗</p>
-   <p>I just wanted to make something a little different for you. Not just a message, not just a picture, but a small surprise that you can open and enjoy.</p>
-   <p>I hope this year brings you endless happiness, good health, success and countless moments that make you genuinely smile. Keep being your wonderful self, keep dreaming big and never stop shining.</p>
-   <p>And whenever life gets busy, remember that you deserve all the beautiful things it has to offer.</p>
-   <p>Once again, happiest birthday, Didi. Kasa laga surprise? 🧿</p>
-   <div class="sign">Your brother, Paras ♡</div>
-  </div>
+<section id="wishes">
+ <div class="section-heading reveal">
+  <p class="eyebrow">Sending good things your way</p>
+  <h2>Birthday <span class="script">Wishes</span></h2>
+  <p>A few wishes for your next beautiful chapter.</p>
+ </div>
+ <div class="wishes-grid">
+  <div class="wish-card reveal"><div class="emoji">🌸</div><h3>Happiness</h3><p>May your days be filled with little joys and big smiles.</p></div>
+  <div class="wish-card reveal"><div class="emoji">✨</div><h3>Dreams</h3><p>May every dream you work for bring you closer to success.</p></div>
+  <div class="wish-card reveal"><div class="emoji">💗</div><h3>Love</h3><p>May you always be surrounded by kindness and love.</p></div>
+  <div class="wish-card reveal"><div class="emoji">🦋</div><h3>Adventure</h3><p>May the coming year bring exciting new experiences.</p></div>
+  <div class="wish-card reveal"><div class="emoji">🌈</div><h3>Good Fortune</h3><p>May wonderful opportunities find their way to you.</p></div>
+  <div class="wish-card reveal"><div class="emoji">🥳</div><h3>Celebration</h3><p>May there always be a reason to celebrate life.</p></div>
  </div>
 </section>
 
-<section class="section wishes" id="wishes">
- <div class="section-inner">
-  <div class="center reveal">
-   <div class="section-kicker">A pocketful of wishes · 03 / 06</div>
-   <h2 class="section-title">Things I wish for you</h2>
-   <p class="section-lead">A few little wishes for your new year around the sun.</p>
-  </div>
-  <div class="wish-grid">
-   <article class="wish-card reveal"><div class="wish-icon">🌷</div><h3>Endless happiness</h3><p>May your everyday life be filled with laughter, peace and reasons to smile.</p></article>
-   <article class="wish-card reveal"><div class="wish-icon">✨</div><h3>Beautiful dreams</h3><p>May every dream you carry find its way into reality, one step at a time.</p></article>
-   <article class="wish-card reveal"><div class="wish-icon">🧿</div><h3>All the good vibes</h3><p>May good people, kind moments and positive energy find their way to you.</p></article>
-  </div>
- </div>
-</section>
-
-<section class="section interactive" id="surprise">
- <div class="section-inner">
-  <div class="center reveal">
-   <div class="section-kicker">One tiny question · 05 / 06</div>
-   <h2 class="section-title">How much do you<br>love surprises?</h2>
-   <p class="section-lead">Choose honestly. Your brother has put effort into this, you know. 😂</p>
-  </div>
-  <div class="surprise-box reveal">
-   <div class="question">Was this surprise successful?</div>
-   <div class="answer-row">
-    <button class="answer" data-answer="obviously">Obviously! 💗</button>
-    <button class="answer" data-answer="cute">Awww, so cute 🥹</button>
-    <button class="answer" data-answer="again">Do it again! 🎉</button>
-   </div>
-   <div class="feedback" id="feedback" aria-live="polite"></div>
-  </div>
- </div>
-</section>
-
-<section class="section cake-section" id="cake">
- <div class="section-inner">
-  <div class="center reveal">
-   <div class="section-kicker">The birthday moment · 06 / 06</div>
-   <h2 class="section-title">Make a wish,<br>Hetvi Didi</h2>
-   <p class="section-lead">Take a deep breath, make your wish and tap the button to blow out the candle.</p>
-  </div>
-  <div class="cake-stage reveal" id="cakeStage">
-   <div class="cake-shadow"></div><div class="cake-base"></div><div class="cake-top"></div><div class="drip"></div>
-   <div class="candle"><div class="flame"></div></div>
-  </div>
-  <button class="cta reveal" id="blow">Blow the candle ✨</button>
-  <div class="wish-result" id="wishResult" aria-live="polite"></div>
-  <p class="cake-instruction">Psst… make a really good wish. 🧿</p>
- </div>
-</section>
-
-<section class="final">
- <div class="reveal">
-  <div class="eyebrow">One last thing</div>
-  <h2>Happiest Birthday!</h2>
-  <p>May your life always have the softness of flowers, the sparkle of stars and the warmth of people who love you. Keep shining, Didi. This little surprise is just one way of saying you are special.</p>
-  <div class="fromline">Made with love by your brother · PARAS</div>
-  <button class="cta" id="finalCelebrate" style="margin-top:28px">One more celebration 🎊</button>
- </div>
-</section>
-<footer>For Hetvi, with love ♡ · A small gift from Paras</footer>
-</main>
-
-<div id="musicModal" style="display:none;position:fixed;inset:0;z-index:120;background:#3b2638d9;backdrop-filter:blur(8px);align-items:center;justify-content:center;padding:20px">
- <div style="width:min(900px,100%);background:#fff7f8;border-radius:22px;padding:16px;position:relative;box-shadow:0 25px 90px #0005">
-  <button id="closeMusic" aria-label="Close music player" style="position:absolute;right:12px;top:8px;border:0;background:#f0d5e1;border-radius:50%;width:34px;height:34px;font-size:20px;color:#80536a">×</button>
-  <div style="font-family:'Playfair Display',serif;color:#a65e7f;padding:4px 40px 12px 4px">Gallan Goodiyaan · Dil Dhadakne Do</div>
-  <div style="aspect-ratio:16/9">
-   <iframe id="songFrame" width="100%" height="100%" src="" title="Gallan Goodiyaan official T-Series video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="border:0;border-radius:14px"></iframe>
-  </div>
-  <p style="font-size:.75rem;color:#98788a;margin:10px 4px 2px">Official music video by T-Series. Internet connection required.</p>
- </div>
-</div>
-
-<script>
-(() => {
- const begin=document.getElementById('begin');
- const intro=document.getElementById('top');
- const exp=document.getElementById('experience');
- const nav=document.getElementById('nav');
- const musicModal=document.getElementById('musicModal');
- const songFrame=document.getElementById('songFrame');
- const musicToggle=document.getElementById('musicToggle');
- let opened=false;
-
- begin.addEventListener('click',()=>{
-  if(opened)return;
-  opened=true;
-  intro.style.transition='opacity 1s ease, transform 1s ease';
-  intro.style.opacity='0';
-  intro.style.transform='scale(1.035)';
-  setTimeout(()=>{
-   intro.style.display='none';
-   exp.classList.add('open');
-   nav.classList.add('visible');
-   window.scrollTo(0,0);
-   burst(150);
-   petals(24);
-  },950);
- });
-
- // MUSIC: starts loading as soon as Play Song is clicked.
- function openMusic(){
-  musicModal.style.display='flex';
-  musicToggle.textContent='♫ Playing song';
-  songFrame.src='https://www.youtube-nocookie.com/embed/jCEdTq3j-0U?autoplay=1&rel=0';
- }
- function closeMusic(){
-  musicModal.style.display='none';
-  songFrame.src='';
-  musicToggle.textContent='♫ Play song';
- }
- musicToggle.addEventListener('click',openMusic);
- document.getElementById('closeMusic').addEventListener('click',closeMusic);
- musicModal.addEventListener('click',e=>{
-  if(e.target===musicModal)closeMusic();
- });
- document.addEventListener('keydown',e=>{
-  if(e.key==='Escape')closeMusic();
- });
-
- // SCROLL REVEALS
- const observer=new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{
-   if(entry.isIntersecting){
-    entry.target.classList.add('in');
-    observer.unobserve(entry.target);
-   }
-  });
- },{threshold:.12});
- document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-
- const progress=document.getElementById('progress');
- addEventListener('scroll',()=>{
-  const max=document.documentElement.scrollHeight-innerHeight;
-  progress.style.width=(max>0?scrollY/max*100:0)+'%';
- },{passive:true});
-
- // SURPRISE QUESTION
- document.querySelectorAll('.answer').forEach(btn=>{
-  btn.addEventListener('click',()=>{
-   document.querySelectorAll('.answer').forEach(b=>b.classList.remove('selected'));
-   btn.classList.add('selected');
-   const messages={
-    obviously:'Mission accomplished! Your brother PARAS takes a bow. 😎💗',
-    cute:'Awww! That was the exact reaction I was hoping for. 🥹🧿',
-    again:'One surprise delivered. Unlimited birthday wishes incoming! 🎉'
-   };
-   document.getElementById('feedback').textContent=messages[btn.dataset.answer];
-   burst(65);
-  });
- });
-
- // ORIGINAL SOUND EFFECTS — no audio files needed.
- let audioCtx;
- function getAudio(){
-  const AC=window.AudioContext||window.webkitAudioContext;
-  if(!AC)return null;
-  if(!audioCtx)audioCtx=new AC();
-  if(audioCtx.state==='suspended')audioCtx.resume();
-  return audioCtx;
- }
-
- function tone(freq,start,duration,type='sine',volume=.07){
-  const ac=getAudio();
-  if(!ac)return;
-  const osc=ac.createOscillator();
-  const gain=ac.createGain();
-  osc.type=type;
-  osc.frequency.setValueAtTime(freq,start);
-  gain.gain.setValueAtTime(.0001,start);
-  gain.gain.exponentialRampToValueAtTime(volume,start+.025);
-  gain.gain.exponentialRampToValueAtTime(.0001,start+duration);
-  osc.connect(gain);
-  gain.connect(ac.destination);
-  osc.start(start);
-  osc.stop(start+duration+.03);
- }
-
- // Sound 1: cheerful celebration melody
- function celebrationSound(){
-  const ac=getAudio();
-  if(!ac)return;
-  const t=ac.currentTime;
-  [[523,0],[659,.10],[784,.20],[1047,.32],[784,.47],[1047,.60]]
-   .forEach(([f,d])=>tone(f,t+d,.24,'triangle',.075));
- }
-
- // Sound 2: soft candle-blowing whoosh
- function candleSound(){
-  const ac=getAudio();
-  if(!ac)return;
-  const t=ac.currentTime;
-  const length=.42;
-  const count=Math.floor(ac.sampleRate*length);
-  const buffer=ac.createBuffer(1,count,ac.sampleRate);
-  const data=buffer.getChannelData(0);
-
-  for(let i=0;i<count;i++){
-   const fade=1-i/count;
-   data[i]=(Math.random()*2-1)*fade*fade*.32;
-  }
-
-  const source=ac.createBufferSource();
-  const filter=ac.createBiquadFilter();
-  const gain=ac.createGain();
-
-  filter.type='lowpass';
-  filter.frequency.value=850;
-  gain.gain.setValueAtTime(.0001,t);
-  gain.gain.linearRampToValueAtTime(.20,t+.045);
-  gain.gain.exponentialRampToValueAtTime(.0001,t+length);
-
-  source.buffer=buffer;
-  source.connect(filter);
-  filter.connect(gain);
-  gain.connect(ac.destination);
-  source.start(t);
-
-  tone(660,t+.08,.16,'sine',.025);
- }
-
- // BLOW THE CANDLE
- document.getElementById('blow').addEventListener('click',()=>{
-  const stage=document.getElementById('cakeStage');
-
-  if(stage.classList.contains('blown')){
-   document.getElementById('wishResult').textContent='Your wish is on its way! 💫';
-   burst(150);
-   return;
-  }
-
-  candleSound();
-  stage.classList.add('blown');
-  document.getElementById('wishResult').textContent='May all your wishes find their way to you, Hetvi. ✨';
-  burst(190);
-  petals(20);
- });
-
- // ONE MORE CELEBRATION
- document.getElementById('finalCelebrate').addEventListener('click',()=>{
-  celebrationSound();
-  burst(300);
-  petals(45);
-  document.getElementById('finalCelebrate').textContent='Celebration mode: ON! 🎉';
- });
-
- // CONFETTI
- const canvas=document.getElementById('confetti');
- const ctx=canvas.getContext('2d');
- let bits=[],raf=0;
-
- function resize(){
-  canvas.width=innerWidth*devicePixelRatio;
-  canvas.height=innerHeight*devicePixelRatio;
-  ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
- }
- addEventListener('resize',resize);
- resize();
-
- function burst(n){
-  const colors=['#e98fb2','#f2c887','#c7b4e3','#a9cdb1','#fff'];
-  for(let i=0;i<n;i++){
-   bits.push({
-    x:innerWidth/2+(Math.random()-.5)*150,
-    y:innerHeight*.42,
-    vx:(Math.random()-.5)*9,
-    vy:-Math.random()*10-2,
-    s:3+Math.random()*6,
-    r:Math.random()*6,
-    vr:(Math.random()-.5)*.25,
-    c:colors[Math.floor(Math.random()*colors.length)],
-    life:130+Math.random()*50
-   });
-  }
-  if(!raf)draw();
- }
-
- function draw(){
-  ctx.clearRect(0,0,innerWidth,innerHeight);
-  bits=bits.filter(b=>b.life-->0&&b.y<innerHeight+30);
-
-  for(const b of bits){
-   b.x+=b.vx;
-   b.y+=b.vy;
-   b.vy+=.13;
-   b.r+=b.vr;
-   ctx.save();
-   ctx.translate(b.x,b.y);
-   ctx.rotate(b.r);
-   ctx.fillStyle=b.c;
-   ctx.fillRect(-b.s/2,-b.s/2,b.s,b.s*1.7);
-   ctx.restore();
-  }
-
-  if(bits.length){
-   raf=requestAnimationFrame(draw);
-  }else{
-   cancelAnimationFrame(raf);
-   raf=0;
-   ctx.clearRect(0,0,innerWidth,innerHeight);
-  }
- }
-
- // FALLING PETALS
- function petals(n){
-  const chars=['✿','❀','♡','✧'];
-  for(let i=0;i<n;i++){
-   const el=document.createElement('span');
-   el.className='fall';
-   el.textContent=chars[Math.floor(Math.random()*chars.length)];
-   el.style.left=Math.random()*100+'vw';
-   el.style.fontSize=(13+Math.random()*18)+'px';
-   el.style.animationDuration=(5+Math.random()*5)+'s';
-   el.style.animationDelay=Math.random()+'s';
-   document.body.appendChild(el);
-   setTimeout(()=>el.remove(),11000);
-  }
- }
-})();
-</script>
-</body>
-</html>
+<section id="surprise">
+ <div class="
