@@ -4,39 +4,35 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#f9e8f1">
+<meta name="description" content="A birthday surprise made with love for Hetvi Didi by Paras.">
 <title>Happiest Birthday Hetvi Didi! 🎂</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
 
 <style>
-:root{
-  --pink:#f5c8dc;--deep:#9b5578;--purple:#a99acb;
-  --cream:#fff9f5;--ink:#563c50;--gold:#d6ae76;
-}
+:root{--pink:#f5c8dc;--deep:#9b5578;--purple:#a99acb;--cream:#fff9f5;--ink:#563c50;--gold:#d6ae76}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
-button{font:inherit;cursor:pointer}
-a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}a{color:inherit;text-decoration:none}
 section{position:relative;padding:100px 7%;overflow:hidden}
 h1,h2,h3{font-family:'Cormorant Garamond',serif}
 h2{font-size:clamp(2.5rem,6vw,4.5rem);font-weight:500}
-p{line-height:1.8}
-.script{font-family:'Great Vibes',cursive;color:var(--deep)}
+p{line-height:1.8}.script{font-family:'Great Vibes',cursive;color:var(--deep)}
 .eyebrow{text-transform:uppercase;letter-spacing:4px;font-size:11px;color:var(--deep);font-weight:700;margin-bottom:16px}
 .section-heading{text-align:center;max-width:700px;margin:0 auto 55px}
 .section-heading p{margin-top:12px;color:#876d80}
-.btn{border:0;border-radius:50px;padding:15px 28px;background:linear-gradient(135deg,#b76d91,#8d5d8e);color:white;font-weight:600;letter-spacing:.4px;box-shadow:0 12px 30px #a65d852b;transition:.35s}
+.btn{border:0;border-radius:50px;padding:15px 28px;background:linear-gradient(135deg,#b76d91,#8d5d8e);color:white;font-weight:600;letter-spacing:.4px;box-shadow:0 12px 30px #a65d852b;transition:transform .35s,box-shadow .35s;display:inline-block}
 .btn:hover{transform:translateY(-4px);box-shadow:0 17px 35px #a65d8545}
+.btn:focus-visible{outline:3px solid #6f4261;outline-offset:4px}
 .btn-outline{background:transparent;border:1px solid #b77b9d;color:var(--deep);box-shadow:none}
 .glow{position:absolute;width:250px;height:250px;border-radius:50%;background:#f4c6dd;filter:blur(90px);opacity:.45;pointer-events:none}
 .reveal{opacity:0;transform:translateY(35px);transition:opacity .9s ease,transform .9s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
 #progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:1000;background:linear-gradient(90deg,#d88eae,#a99acb)}
 
-/* INTRO */
-#intro{min-height:100svh;display:grid;place-items:center;text-align:center;padding:30px 20px;background:radial-gradient(ellipse at 50% 30%,#fff 0%,#fbe8f1 45%,#e9ddf2 100%)}
+#intro{min-height:100svh;display:grid;place-items:center;text-align:center;padding:30px 20px;background:radial-gradient(ellipse at 50% 30%,#fff 0%,#fbe8f1 45%,#e9ddf2 100%);z-index:2}
 .intro-content{position:relative;z-index:2;max-width:760px}
 .intro-date{letter-spacing:5px;text-transform:uppercase;font-size:12px;color:#966b88}
 .intro-title{font-size:clamp(3.2rem,10vw,7rem);line-height:1.05;margin:22px 0}
@@ -48,35 +44,25 @@ p{line-height:1.8}
 .sparkle{position:absolute;border-radius:50%;background:white;box-shadow:0 0 18px 5px #fff;animation:twinkle 3s infinite alternate}
 @keyframes twinkle{from{opacity:.2;transform:scale(.6)}to{opacity:1;transform:scale(1.3)}}
 
-/* NAV */
 nav{position:sticky;top:0;z-index:100;background:#fff9f2df;backdrop-filter:blur(15px);border-bottom:1px solid #e8d7e1;display:flex;justify-content:center;gap:clamp(12px,3vw,35px);padding:15px 10px;flex-wrap:wrap}
-nav a{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#805e75}
-nav a:hover{color:#c06d97}
+nav a{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#805e75}nav a:hover{color:#c06d97}
 
-/* HERO */
 #home{min-height:90vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px;background:linear-gradient(130deg,#fff8f3,#f8e5ef 55%,#eee6f6)}
-.hero-copy{max-width:560px;z-index:2}
-.hero-copy h1{font-size:clamp(3.5rem,7vw,6.5rem);line-height:.98;margin:15px 0}
+.hero-copy{max-width:560px;z-index:2}.hero-copy h1{font-size:clamp(3.5rem,7vw,6.5rem);line-height:.98;margin:15px 0}
 .hero-copy .subtitle{font-size:17px;color:#80677c;margin:25px 0}
 .hero-photo-wrap{position:relative;max-width:430px;margin:auto}
 .hero-photo{width:100%;height:570px;object-fit:cover;object-position:center 25%;border-radius:48% 48% 18px 18px;border:9px solid #fff;box-shadow:0 25px 70px #8d56752b}
 .photo-caption{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);background:white;padding:13px 25px;border-radius:40px;white-space:nowrap;box-shadow:0 8px 25px #714d6520;font-family:'Great Vibes';font-size:25px;color:var(--deep)}
 .hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
 
-/* BOUQUET */
-#bouquet{background:linear-gradient(150deg,#fffaf6,#f8e7f0)}
-.bouquet-area{max-width:800px;margin:auto;text-align:center}
+#bouquet{background:linear-gradient(150deg,#fffaf6,#f8e7f0)}.bouquet-area{max-width:800px;margin:auto;text-align:center}
 .bouquet{height:330px;max-width:420px;margin:0 auto 35px;position:relative;display:flex;justify-content:center;align-items:flex-end}
 .stems{position:absolute;bottom:12px;width:6px;height:180px;background:linear-gradient(90deg,#628f70,#9bbd8c);border-radius:10px;transform-origin:bottom}
 .stem1{transform:rotate(-28deg);height:170px}.stem2{transform:rotate(-12deg);height:200px}.stem3{transform:rotate(8deg);height:190px}.stem4{transform:rotate(25deg);height:170px}
 .flower{position:absolute;width:75px;height:75px;bottom:180px;animation:bloom 1.5s backwards}
-.flower:nth-of-type(6){left:18%;bottom:155px;animation-delay:.3s}
-.flower:nth-of-type(7){left:33%;bottom:205px;animation-delay:.6s}
-.flower:nth-of-type(8){left:51%;bottom:210px;animation-delay:.9s}
-.flower:nth-of-type(9){left:68%;bottom:165px;animation-delay:1.2s}
-.flower:nth-of-type(10){left:40%;bottom:145px;animation-delay:1.5s}
+.flower:nth-of-type(6){left:18%;bottom:155px;animation-delay:.3s}.flower:nth-of-type(7){left:33%;bottom:205px;animation-delay:.6s}.flower:nth-of-type(8){left:51%;bottom:210px;animation-delay:.9s}.flower:nth-of-type(9){left:68%;bottom:165px;animation-delay:1.2s}.flower:nth-of-type(10){left:40%;bottom:145px;animation-delay:1.5s}
 .petal{position:absolute;width:28px;height:42px;border-radius:50%;left:24px;top:0;transform-origin:14px 37px;background:linear-gradient(#ffdfeb,#e9a5c4)}
-.petal:nth-child(2){transform:rotate(60deg)}.petal:nth-child(3){transform:rotate(120deg)}.petal:nth-child(4){transform:rotate(180deg)}.petal:nth-child(5){transform:rotate(240deg)}.petal:nth-child(6){transform:rotate(300deg)}
+.flower .petal:nth-child(2){transform:rotate(60deg)}.flower .petal:nth-child(3){transform:rotate(120deg)}.flower .petal:nth-child(4){transform:rotate(180deg)}.flower .petal:nth-child(5){transform:rotate(240deg)}.flower .petal:nth-child(6){transform:rotate(300deg)}
 .flower-center{position:absolute;width:20px;height:20px;border-radius:50%;background:#e5b66d;left:28px;top:28px;z-index:2}
 .wrap{position:absolute;bottom:0;width:230px;height:125px;background:linear-gradient(135deg,#e8c0d2,#c68ba9);clip-path:polygon(8% 0,92% 0,70% 100%,30% 100%);opacity:.95}
 .bow{position:absolute;bottom:105px;width:65px;height:35px;border:8px solid #a96588;border-radius:50% 50% 10% 50%;transform:rotate(20deg)}
@@ -85,42 +71,26 @@ nav a:hover{color:#c06d97}
 .bouquet-message{font-family:'Great Vibes';font-size:clamp(2rem,5vw,3.5rem);color:var(--deep)}
 .bouquet-note{max-width:550px;margin:12px auto 25px;color:#80677c}
 
-/* GALLERY */
-#memories{background:#fffaf7}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;max-width:1100px;margin:auto}
+#memories{background:#fffaf7}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;max-width:1100px;margin:auto}
 .gallery-card{background:white;padding:12px 12px 22px;box-shadow:0 15px 40px #77526916;transform:rotate(var(--tilt));transition:.5s}
-.gallery-card:hover{transform:translateY(-10px) rotate(0deg)}
-.gallery-card img{width:100%;height:360px;object-fit:cover;display:block;border-radius:3px}
-.gallery-card p{text-align:center;font-family:'Great Vibes';font-size:27px;margin-top:15px;color:var(--deep)}
-.memory-note{text-align:center;margin-top:35px;color:#896e81}
+.gallery-card:hover{transform:translateY(-10px) rotate(0)}.gallery-card img{width:100%;height:360px;object-fit:cover;display:block;border-radius:3px}
+.gallery-card p{text-align:center;font-family:'Great Vibes';font-size:27px;margin-top:15px;color:var(--deep)}.memory-note{text-align:center;margin-top:35px;color:#896e81}
 
-/* LETTER */
-#letter{background:linear-gradient(135deg,#eee7f5,#fbe9f1)}
-.letter-paper{max-width:780px;margin:auto;padding:clamp(25px,6vw,65px);background:#fffdf8;border:1px solid #ead9c7;box-shadow:0 25px 70px #72536b20;position:relative}
+#letter{background:linear-gradient(135deg,#eee7f5,#fbe9f1)}.letter-paper{max-width:780px;margin:auto;padding:clamp(25px,6vw,65px);background:#fffdf8;border:1px solid #ead9c7;box-shadow:0 25px 70px #72536b20;position:relative}
 .letter-paper:before{content:"";position:absolute;inset:12px;border:1px solid #ead9d9;pointer-events:none}
-.letter-paper h3{font-size:2.5rem;color:var(--deep);margin-bottom:20px}
-.letter-paper p{margin:14px 0;color:#725b6d}
+.letter-paper h3{font-size:2.5rem;color:var(--deep);margin-bottom:20px}.letter-paper p{margin:14px 0;color:#725b6d}
 .signature{font-family:'Great Vibes';font-size:40px;color:var(--deep);margin-top:25px}
 
-/* WISHES */
-#wishes{background:#fffaf6}
-.wishes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1050px;margin:auto}
+#wishes{background:#fffaf6}.wishes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1050px;margin:auto}
 .wish-card{background:linear-gradient(145deg,#fff,#f9edf3);padding:32px 25px;border-radius:18px;text-align:center;border:1px solid #f0dce7;transition:.4s}
-.wish-card:hover{transform:translateY(-8px);box-shadow:0 15px 35px #8d56751a}
-.wish-card .emoji{font-size:36px;margin-bottom:15px}
-.wish-card h3{font-size:27px;margin-bottom:8px;color:var(--deep)}
-.wish-card p{font-size:14px;color:#806d7d}
+.wish-card:hover{transform:translateY(-8px);box-shadow:0 15px 35px #8d56751a}.wish-card .emoji{font-size:36px;margin-bottom:15px}
+.wish-card h3{font-size:27px;margin-bottom:8px;color:var(--deep)}.wish-card p{font-size:14px;color:#806d7d}
 
-/* QUESTION */
-#surprise{text-align:center;background:linear-gradient(130deg,#f9e5ee,#ece6f6)}
-.question-box{max-width:650px;margin:auto}
-.question-box h2{margin-bottom:20px}
-.answer-buttons{display:flex;justify-content:center;gap:15px;margin:30px 0;flex-wrap:wrap}
+#surprise{text-align:center;background:linear-gradient(130deg,#f9e5ee,#ece6f6)}.question-box{max-width:650px;margin:auto}
+.question-box h2{margin-bottom:20px}.answer-buttons{display:flex;justify-content:center;gap:15px;margin:30px 0;flex-wrap:wrap}
 #answerMessage{min-height:45px;font-family:'Great Vibes';font-size:32px;color:var(--deep)}
 
-/* CAKE */
-#cake-section{background:#fff9f5;text-align:center}
-.cake-wrap{position:relative;width:250px;height:240px;margin:40px auto 20px}
+#cake-section{background:#fff9f5;text-align:center}.cake-wrap{position:relative;width:250px;height:240px;margin:40px auto 20px}
 .cake-base{position:absolute;bottom:20px;left:20px;width:210px;height:100px;background:#d78ead;border-radius:15px 15px 25px 25px;box-shadow:inset 0 -12px #bd7396}
 .cake-base:before{content:"";position:absolute;top:0;left:0;width:100%;height:28px;background:#fff0f5;border-radius:50%}
 .cake-top{position:absolute;bottom:110px;left:35px;width:180px;height:60px;background:#f5c8d9;border-radius:50% 50% 8px 8px}
@@ -128,28 +98,19 @@ nav a:hover{color:#c06d97}
 .candle{position:absolute;bottom:168px;left:119px;width:13px;height:53px;background:repeating-linear-gradient(45deg,#fff 0 6px,#b18bc6 6px 12px);border-radius:3px}
 .flame{position:absolute;bottom:220px;left:116px;width:20px;height:29px;background:radial-gradient(ellipse at 50% 70%,#fff5b0 0 15%,#ffbd5d 40%,#f27a49 75%);border-radius:50% 50% 45% 45%;filter:drop-shadow(0 0 12px #ffba59);animation:flicker .5s infinite alternate}
 @keyframes flicker{to{transform:scale(.85) rotate(5deg)}}
-.cake-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
-#wishReveal{margin-top:25px;font-family:'Great Vibes';font-size:35px;color:var(--deep);min-height:45px}
+.cake-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}#wishReveal{margin-top:25px;font-family:'Great Vibes';font-size:35px;color:var(--deep);min-height:45px}
 
-/* FINALE */
 #finale{min-height:85vh;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at center,#fce9f1,#e9def1)}
-.finale-inner{max-width:800px}
-.finale-inner h2{font-size:clamp(3rem,8vw,6rem);line-height:1.1;margin:20px 0}
-.finale-inner p{font-size:16px;color:#80677c}
-.finale-sign{font-family:'Great Vibes';font-size:42px;color:var(--deep);margin-top:25px}
+.finale-inner{max-width:800px}.finale-inner h2{font-size:clamp(3rem,8vw,6rem);line-height:1.1;margin:20px 0}
+.finale-inner p{font-size:16px;color:#80677c}.finale-sign{font-family:'Great Vibes';font-size:42px;color:var(--deep);margin-top:25px}
 footer{text-align:center;padding:25px;background:#f0e2ec;color:#846a7c;font-size:12px}
 
-/* MUSIC */
 .music-button{position:fixed;right:20px;bottom:20px;z-index:150;width:55px;height:55px;border-radius:50%;border:0;background:#a96d91;color:white;font-size:22px;box-shadow:0 8px 25px #80506d44}
 .music-modal{display:none;position:fixed;inset:0;z-index:500;background:#332333aa;backdrop-filter:blur(8px);place-items:center;padding:20px}
-.music-modal.show{display:grid}
-.music-card{width:min(420px,100%);background:#fff8f5;padding:30px;border-radius:22px;text-align:center;position:relative}
-.music-card h3{font-size:32px;color:var(--deep)}
-.music-card p{font-size:13px;margin:12px 0 20px;color:#80677c}
-.music-card iframe{width:100%;height:190px;border:0;border-radius:12px}
-.close-music{position:absolute;right:15px;top:12px;border:0;background:none;font-size:25px;color:#8c667d}
+.music-modal.show{display:grid}.music-card{width:min(420px,100%);background:#fff8f5;padding:30px;border-radius:22px;text-align:center;position:relative}
+.music-card h3{font-size:32px;color:var(--deep)}.music-card p{font-size:13px;margin:12px 0 20px;color:#80677c}
+.music-card iframe{width:100%;height:190px;border:0;border-radius:12px}.close-music{position:absolute;right:15px;top:12px;border:0;background:none;font-size:25px;color:#8c667d}
 
-/* PARTICLES */
 #petals{position:fixed;inset:0;pointer-events:none;z-index:90;overflow:hidden}
 .petal-fall{position:absolute;top:-30px;animation:fall linear forwards;opacity:.8}
 @keyframes fall{to{transform:translateY(110vh) rotate(600deg);opacity:0}}
@@ -157,29 +118,29 @@ footer{text-align:center;padding:25px;background:#f0e2ec;color:#846a7c;font-size
 @keyframes confettiFall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
 
 @media(max-width:800px){
- section{padding:75px 6%}
- #home{grid-template-columns:1fr;text-align:center;gap:45px}
- .hero-copy{margin:auto}
- .hero-buttons{justify-content:center}
- .hero-photo{height:470px;max-width:360px}
- .gallery{grid-template-columns:1fr 1fr;gap:15px}
- .gallery-card img{height:290px}
- .wishes-grid{grid-template-columns:1fr 1fr}
+section{padding:75px 6%}
+#home{grid-template-columns:1fr;text-align:center;gap:45px}
+.hero-copy{margin:auto}.hero-buttons{justify-content:center}
+.hero-photo{height:470px;max-width:360px}
+.gallery{grid-template-columns:1fr 1fr;gap:15px}
+.gallery-card img{height:290px}
+.wishes-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:500px){
- nav{gap:12px;padding:12px 5px}
- nav a{font-size:9px;letter-spacing:.5px}
- .gallery{grid-template-columns:1fr}
- .gallery-card{max-width:340px;margin:auto;width:100%}
- .gallery-card img{height:390px}
- .wishes-grid{grid-template-columns:1fr}
- .hero-photo{height:430px}
- .intro-title{font-size:3.5rem}
- .bouquet{transform:scale(.85);margin-top:-15px;margin-bottom:0}
+nav{gap:12px;padding:12px 5px}
+nav a{font-size:9px;letter-spacing:.5px}
+.gallery{grid-template-columns:1fr}
+.gallery-card{max-width:340px;margin:auto;width:100%}
+.gallery-card img{height:390px}
+.wishes-grid{grid-template-columns:1fr}
+.hero-photo{height:430px}
+.intro-title{font-size:3.5rem}
+.bouquet{transform:scale(.85);margin-top:-15px;margin-bottom:0}
 }
 @media(prefers-reduced-motion:reduce){
- *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
+*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
+#openSurprise{position:relative;z-index:10;touch-action:manipulation}
 </style>
 </head>
 
@@ -197,7 +158,7 @@ footer{text-align:center;padding:25px;background:#f0e2ec;color:#846a7c;font-size
   <p class="eyebrow">A small gift from your brother PARAS</p>
   <h1 class="intro-title script">A little magic<br>for Hetvi Didi</h1>
   <p class="intro-sub">SOME MOMENTS DESERVE TO BE CELEBRATED ✨</p>
-  <button class="btn" id="openSurprise">Open Your Surprise ✨</button>
+  <button class="btn" id="openSurprise" type="button" onclick="openBirthdaySurprise()">Open Your Surprise ✨</button>
   <p style="margin:25px 0;color:#866c80;font-size:14px">A little surprise, made with lots of love.</p>
  </div>
 </section>
@@ -239,12 +200,11 @@ footer{text-align:center;padding:25px;background:#f0e2ec;color:#846a7c;font-size
    <div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="flower-center"></i></div>
    <div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="flower-center"></i></div>
    <div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="flower-center"></i></div>
-   <div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="flower-center"></i></div>
    <div class="wrap"></div><div class="bow"></div>
   </div>
   <h3 class="bouquet-message">A little bouquet for you 🌷</h3>
   <p class="bouquet-note">A little bouquet for someone who deserves all the beautiful things. May your days bloom with happiness, laughter and endless possibilities.</p>
-  <button class="btn btn-outline" id="flowerMessage">A Secret Flower Message 💗</button>
+  <button class="btn btn-outline" id="flowerMessage" type="button">A Secret Flower Message 💗</button>
   <p id="flowerSecret" style="margin-top:18px;min-height:35px;color:#9b5578"></p>
  </div>
 </section>
@@ -305,4 +265,4 @@ footer{text-align:center;padding:25px;background:#f0e2ec;color:#846a7c;font-size
 </section>
 
 <section id="surprise">
- <div class="
+ <div class="questio
